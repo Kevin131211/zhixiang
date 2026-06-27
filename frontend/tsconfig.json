@@ -1,0 +1,49 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Path mapping */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src"],
+  "exclude": [
+    "src/components/Layout.tsx",
+    "src/components/Navbar.tsx",
+    "src/components/Breadcrumb.tsx",
+    "src/components/ErrorBoundary.tsx",
+    "src/components/GitHubConfig.tsx",
+    "src/components/Tooltip.tsx",
+    "src/components/Toast.tsx",
+    "src/components/UserOverview.tsx",
+    "src/components/StatsCharts.tsx",
+    "src/components/RepoList.tsx",
+    "src/components/EmptyState.tsx",
+    "src/components/LoadingSpinner.tsx",
+    "src/components/Skeleton.tsx",
+    "src/store",
+    "src/api/github.ts",
+    "src/services"
+  ],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}

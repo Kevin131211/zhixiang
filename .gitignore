@@ -1,0 +1,42 @@
+# 依赖
+node_modules/
+dist/
+build/
+
+# 环境变量与密钥
+.env
+.env.local
+.env.*.local
+
+# 运行时数据（含 API 配置 分析报告 用量统计）
+backend/data/
+!backend/data/.gitkeep
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 测试与覆盖率
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# 构建缓存
+.cache/
+.parcel-cache/
+.turbo/
+
+# 临时文件
+*.tmp
+*.bak
+*~
